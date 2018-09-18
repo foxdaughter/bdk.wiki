@@ -82,6 +82,3 @@ can be found in the Builds and Talents page.</li>
 <li><a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-gear-best-in-slot">Gear and Best in Slot</a>: find the best gear you can wear;</li>
 <li><a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-simulations">Simulations</a>: if you are interested in simulations results from SimulationCraft.</li>
 </ul>
-
-
-        </div>
