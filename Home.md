@@ -1,7 +1,3 @@
-
-
-
-    <h2 class="toc_no_parsing">General Information</h2>
 <p>
 Welcome to our Blood Death Knight tank guide for World of Warcraft Battle for Azeroth (BfA) 8.0.1. Here, you will learn
 everything you need to know about playing a Blood Death Knight in a raid environment
@@ -86,53 +82,6 @@ can be found in the Builds and Talents page.</li>
 <li><a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-gear-best-in-slot">Gear and Best in Slot</a>: find the best gear you can wear;</li>
 <li><a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-simulations">Simulations</a>: if you are interested in simulations results from SimulationCraft.</li>
 </ul>
-
-    <div class="guide_prev_next">
-      <div class="guide_next_wrapper"><div class="guide_next"><a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-easy-mode"><span class="guide_prev_next_description guide_next_description">Easy Mode</span><span class="guide_next_arrow">⋙</span></a></div></div>
-    </div>
-<h2 id="changelog">6. ChangeLog</h2>
-
-<ul class="changelog">
-<li><b>06 Sep. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-uldir-boss-by-boss">bosses page</a>):</b> Updated MOTHER and Fetid Devourer recommendations.</li>
-<li><b>04 Sep. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-gems-enchants-consumables">enchants page</a>):</b> Added Strength gem recommendation.</li>
-<li><b>04 Sep. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-uldir-boss-by-boss">bosses page</a>):</b> Added Uldir boss recommendations.</li>
-<li><b>02 Sep. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-mythic-plus-tips">mythic+ page</a>):</b> Added dungeon tips.</li>
-<li><b>26 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-macros-addons">addons page</a>):</b> Fixed Death and Decay macro to cast at cursor.</li>
-<li><b>24 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-mythic-plus-tips">mythic+ page</a>):</b> Made minor changes to talent recommendations.</li>
-<li><b>24 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-azerite-traits-powers-and-armor">azerite traits and gear page</a>):</b> Made a few tweaks to the page.</li>
-<li><b>24 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-easy-mode">easy mode page</a>):</b> Clarified stat/upgrade priority.</li>
-<li><b>24 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-spec-builds-talents">talents page</a>):</b> Updated talent recommendations for Levels 56, 75, and 100.</li>
-<li><b>24 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-uldir-boss-by-boss">bosses page</a>):</b> Updated Azerite Trait and Gear recommendations.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-gear-best-in-slot">gear page</a>):</b> Updated for Battle for Azeroth launch.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-gems-enchants-consumables">enchants page</a>):</b> Updated for Battle for Azeroth launch.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-stat-priority">stats page</a>):</b> Updated for Battle for Azeroth launch.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-uldir-boss-by-boss">bosses page</a>):</b> Page added.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-faq">FAQ page</a>):</b> Page added.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-mythic-plus-tips">mythic+ page</a>):</b> Page added.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-azerite-traits-powers-and-armor">azerite traits and gear page</a>):</b> Page added.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-spec-builds-talents">talents page</a>):</b> Updated for Battle for Azeroth launch.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-easy-mode">easy mode page</a>):</b> Updated for Battle for Azeroth launch.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-simulations">simulations page</a>):</b> Page added.</li>
-<li><b>13 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-rotation-cooldowns-abilities">rotation page</a>):</b> Updated for Battle for Azeroth launch.</li>
-<li><b>04 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-easy-mode">easy mode page</a>):</b> Updated Rotation to include new optimizations.</li>
-<li><b>04 Aug. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-rotation-cooldowns-abilities">rotation page</a>):</b> Updated the rotation to include new optimizations.</li>
-<li><b>23 Jul. 2018 (<a href="//www.icy-veins.com/wow/blood-death-knight-pve-tank-gear-best-in-slot">gear page</a>):</b> Updated Legendary ranking.</li>
-<li><b>16 Jul. 2018 (this page):</b> Updated for the Battle for Azeroth pre-patch.</li>
-</ul>
-
-<span id="changelog_show_all">+ show all entries</span>
-<span id="changelog_show_only_10">- show only 10 entries</span>
-
-         </div>
-
-
-        <div class="page_content_footer">
-          <span class="page_forum">For help, theorycrafting, and more please visit our <a href="https://www.icy-veins.com/forums/forum/18-death-knight">Death Knight Forum</a></span>
-<span class="page_comments"><a href="https://www.icy-veins.com/forums/topic/38305-blood-death-knight-801">36 comments</a></span>
-        </div>
-
-        </div>
-
 
 
         </div>
