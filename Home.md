@@ -1,12 +1,10 @@
 <p>
-Welcome to our Blood Death Knight tank guide for World of Warcraft Battle for Azeroth (BfA) 8.0.1. Here, you will learn
-everything you need to know about playing a Blood Death Knight in a raid environment
-and in Mythic+ dungeons.</p>
-          <h2 class="toc_no_parsing">About Our Author</h2>
-      <p>This guide has been reviewed and approved by <a href="https://worldofwarcraft.com/en-us/character/proudmoore/volstatsz">Volstatsz</a> who
-    raids in <a href="https://www.wowprogress.com/guild/us/proudmoore/Eternal+Kingdom">Eternal Kingdom</a>.
-    He is a Blood Death Knight theorycrafter and moderator for the Acherus Death
-    Knight community. You can follow him on <a href="http://twitter.com/volstatsz">Twitter</a>.</p>
+Добро пожаловать! 
+Этот гайд посвящен БДК в рейдах и мифик+ (актуально для 8.0.1).
+</p>
+          <h2 class="toc_no_parsing">Об авторе</h2>
+      <p>Гайд был вычитан и одобрен <a href="https://worldofwarcraft.com/en-us/character/proudmoore/volstatsz">Volstatsz</a>, рейдящим в составе <a href="https://www.wowprogress.com/guild/us/proudmoore/Eternal+Kingdom">Eternal Kingdom</a>. Подписаться на него можно в <a href="http://twitter.com/volstatsz">Twitter</a>.</p>
+<p>Перевели foxdaughter и ZabimarU.</p>
 
 <h2 id="sec-1">1. Class Overview</h2>
     <p>The Blood specialization has an engaging playstyle, using self-healing
